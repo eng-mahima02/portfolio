@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahima - portfolio</title>
+    <link rel="preconnect" href="https://fons.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap
+" rel="stylesheet">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: rgb(0, 0, 33);
+            color: white;
+            font-family: 'poppins',sans-serif;
+        }
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: rgb(18, 18, 62);
+        }
+        nav ul{
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li{
+            list-style: none;
+            margin: 0 23px;
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+        }
+        nav ul li a:hover{
+            font-size: 1.01rem;
+            color:rgb(140, 140, 158);
+        }
+        .main hr{
+            border: 0;
+            background: #9c97f1;
+            height: 1,2px;
+            margin: 60px 84px;
+        }
+        .left{
+            font-size: 1.5rem;
+        }
+        .firstsection{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 23vh 0;
+
+        }
+        .firstsection>div{
+            width: 30%;
+        }
+        .leftsection{
+            font-size: 3rem;             
+        }
+        .leftSection .buttons{
+            padding: 50px 0;
+        }
+        .leftsection .btn {
+            padding: 12px; 
+            background: #1e2167;
+            color: white;       
+            border: 2px solid white;   
+            border-radius: 6px;
+            font-size: 20px;
+            cursor: pointer;  
+        }
+        .rightsection img{
+        width: 80%;
+        margin: 50px 0;
+        }
+        .purple{
+            color: rgb(174, 129, 222);
+        }
+        .text-gray{
+            color: gray;
+        }
+        #element{
+            color:rgb(170, 107, 228);
+        }
+        .secondSection{
+            max-width: 80vw;
+            margin: auto;
+            height: 80vh;
+        }   
+        .secondSection h1{
+            font-size: 1.9rem;
+        }
+        .secondSection .box {
+            background: white;
+            width: 76vw;
+            height: 2px;
+            margin: 56px 0;
+            display: flex;
+        }
+        .secondSection .vertical{
+            height: 93px;
+            width: 1px;
+            background-color: white;
+            margin: 0 120px;
+        }
+        .image-top{
+            width: 23px;
+            position: relative;
+            top: -32px;
+            left: -9px;
+
+        }
+        .vertical-title{
+            position: relative;
+            top: 75px;
+            width: 150px;
+
+        }
+        .vertical-desc{
+            position: relative;
+            top: 86px;
+            color: gray;
+            width: 150px;
+            font-size: 9px;
+
+        }
+        .simple-footer {
+  background: #0e0e1a;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: gray;
+}
+
+.simple-footer a {
+  color: #9c97f1;
+  text-decoration: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+nav ul li a {
+  position: relative;
+}
+
+nav ul li a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #9c97f1;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+
+    </style>
+</head>
+<body>
+    <header> 
+        <nav>
+            <div class="left">Mahima's Portfolio</div>
+            <div class="right"></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <a href="mailto:goyalmahima88@gmail.com">Contact me</a>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="firstsection"> 
+     <div class="leftsection">
+                Hi,I am <span class="purple">Mahima goyal,</span>
+                 
+                <div> a computer science engineering student</div>
+                
+                <span id="element"></span>
+                <div class="buttons">
+                     <a href="resume3.pdf" target="_blank"> 
+                    <button class="btn">Download Resume</button></a>
+                    <a href="https://github.com/eng-mahima02" target="_blank">
+                     <button class="btn">Visit Github</button></a>
+                     
+                </div>
+            </div>
+            <div class="rightsection">
+                <img src="pg.jpg" alt="">
+            </div>
+        </section>
+        <hr>
+        <section class="secondSection">
+            <span class="text-gray">What I have done so far</span>
+           <h1>Academic Background</h1>
+
+           <div class="box">
+           <div class="vertical">
+            <img class="image-top" src="developer.png" alt="">
+            <div class="vertical-title">
+                Education
+            </div>
+            <div class="vertical-desc">
+                B.Tech in Computer Science & Engineering (2024 – Present)  
+Jaipur National University  
+
+Senior Secondary (12th) – 2024  
+Secondary (10th) – 2022
+
+             
+            </div>
+           </div>
+           <div class="vertical">
+            <img class="image-top" src="developer.png" alt="">
+            <div class="vertical-title">
+                Projects
+            </div>
+            <div class="vertical-desc">
+                Portfolio Website  
+• Built using HTML & CSS  
+• Responsive layout  
+• Animated text using Typed.js  
+
+Simple Calculator  
+• HTML, CSS, JavaScript  
+• Performs basic arithmetic operations
+            </div>
+           </div>
+    <div class="vertical">
+            <img class="image-top" src="developer.png" alt="">
+            <div class="vertical-title">
+                Skills
+            </div>
+            <div class="vertical-desc">
+                • HTML  
+                • CSS  
+                • Basic JavaScript  
+                • Python
+                • GitHub (Basic)
+                  
+
+            </div>
+           </div>
+           <div class="vertical">
+            <img class="image-top" src="developer.png" alt="">
+            <div class="vertical-title">
+                Projects
+            </div>
+            <div class="vertical-desc">
+                I have completed beginner-level projects using HTML, C, 
+                and Python, focusing on applying theoretical programming concepts. 
+                My Python projects helped me improve logic building, problem-solving
+                 and understanding of basic automation and data handling.
+                
+                
+                 
+            </div>
+           </div>
+    
+
+           </div>
+        </section>
+    </main>
+    <footer class="simple-footer">
+  <p>
+    © 2026 Mahima Goyal · Built with HTML & CSS · 
+    <a href="https://github.com/eng-mahima02" target="_blank">GitHub</a>
+  </p>
+</footer>
+
+    
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+    var typed = new Typed('#element', {
+      strings: ['and interested in web development'],
+      typeSpeed: 50,
+    });
+  </script>
+</body>
+</html>
